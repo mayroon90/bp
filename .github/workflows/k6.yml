@@ -14,7 +14,7 @@ jobs:
     - name: Pull Docker image for k6
       run: docker pull loadimpact/k6
     - name: Run k6 load test
-      run: docker run -i loadimpact/k6 run - PerfTests/test.js k6report.txt
+      run: docker run -i loadimpact/k6 run - < PerfTests/test.js > k6report.txt
     - uses: actions/upload-artifact@v4
       with:
         name: k6report
