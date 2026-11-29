@@ -82,7 +82,7 @@ export default function() {
   // now POST form with cookie set and hidden field set to anti forgery token etc. 
   // POST with random data to prevent server cached response to POST, discard response body
   res = res.submitForm({
-    fields: { BP.Systolic: getRandomInt(70, 140).toString(), BP_Diastolic: getRandomInt(40, 100).toString()}
+    fields: { BP_Systolic: getRandomInt(70, 140).toString(), BP_Diastolic: getRandomInt(40, 100).toString()}
   });
 
   check(res, {
