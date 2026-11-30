@@ -36,7 +36,7 @@ jobs:
           projectBaseDir: .
           args: >
             -Dsonar.organization=mayroon90
-            -Dsonar.projectKey=BP_github_token
+            -Dsonar.projectKey=mayroon90_bp
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
