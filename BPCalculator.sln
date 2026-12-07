@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "unittestBP", "unittestBP\un
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AcceptanceTests", "AcceptanceTests\AcceptanceTests.csproj", "{DA82CDC1-62B0-4F4B-A12C-6576118718D0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "E2ETests", "E2ETests\E2ETests.csproj", "{2419CEF1-C782-4695-809A-8512A36B474B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{DA82CDC1-62B0-4F4B-A12C-6576118718D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DA82CDC1-62B0-4F4B-A12C-6576118718D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DA82CDC1-62B0-4F4B-A12C-6576118718D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2419CEF1-C782-4695-809A-8512A36B474B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2419CEF1-C782-4695-809A-8512A36B474B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2419CEF1-C782-4695-809A-8512A36B474B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2419CEF1-C782-4695-809A-8512A36B474B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
