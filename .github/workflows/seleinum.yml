@@ -1,0 +1,36 @@
+name: Build and run selenim test
+
+env:
+  AZURE_WEBAPP_NAME: bpcalculator    # set this to the name of your Azure Web App
+  AZURE_WEBAPP_PACKAGE_PATH: '.'      # set this to the path to your web app project, defaults to the repository root
+  DOTNET_VERSION: '10'                 # set this to the .NET Core version to use
+
+on:
+ workflow_dispatch:                                # manually triggered
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
+            
+      - name: Install dependencies
+        run: dotnet restore BPCalculator/
+
+      - name: Build with dotnet
+        run: dotnet build --configuration Release
+
+      # run standard unit tests
+      - name: Run Selenium Tests
+        run: dotnet test E2ETests/E2ETests.csproj /Settings:E2ETests/SeleniumTest.runsettings --logger:"trx;LogFileName=selenium.trx"
+  
+      # Upload results of selenium tests
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Selenium Tests Results
+          path: TestResults/selenium.trx
