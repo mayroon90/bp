@@ -27,7 +27,7 @@ jobs:
 
       # run standard unit tests
       - name: Run Selenium Tests
-        run: dotnet test E2ETests/E2ETests.csproj /Settings:E2ETests/SeleniumTest.runsettings --logger:"trx;LogFileName=selenium.trx"
+        run: dotnet test E2ETests/E2ETests.csproj --settings:E2ETests/SeleniumTest.runsettings --logger:"trx;LogFileName=selenium.trx"
   
       # Upload results of selenium tests
       - uses: actions/upload-artifact@v7
