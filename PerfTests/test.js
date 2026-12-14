@@ -20,13 +20,13 @@ export let options = {
     { duration: "1m", target: 0 }             // 1 less vu every 3 seconds
   ],
   
-  // set a threshold at 100 ms request duration for 95th percentile
+  // set a threshold at 150 ms request duration for 95th percentile
   // request duration = time spent sending request, waiting for response, and receiving response
   // aka "response time"
   // the test will be marked as failed by threshold if the value is exceeded 
-  // i.e. 95% of request duration times should be < 100 ms
+  // i.e. 95% of request duration times should be < 150 ms
  	thresholds: {
-    "http_req_duration": ["p(95) < 5000"]
+    "http_req_duration": ["p(95) < 150"]
   },
 
   // Don't save the bodies of HTTP responses by default, for improved performance
